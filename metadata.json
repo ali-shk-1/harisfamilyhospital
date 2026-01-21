@@ -1,0 +1,7 @@
+{
+  "name": "Haris Family Hospital",
+  "description": "A luxury-grade, modern healthcare website for Haris Family Hospital in H-13, Islamabad, blending medical credibility with Gen-Z inspired aesthetics and emotional warmth.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
